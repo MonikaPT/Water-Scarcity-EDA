@@ -10,6 +10,10 @@ techniques to study water scarcity patterns across states,
 changes over time, distributions, outliers, and relationships
 with selected infrastructure-related variables.
 
+### Dataset Note
+
+The dataset used in this project was provided for analysis and practice purposes, and its original source could not be independently verified. Therefore, the findings presented in this project should be interpreted as exploratory observations from the dataset rather than official water scarcity statistics.
+
 ## Objectives
 
 - Analyze state-wise water scarcity patterns.
